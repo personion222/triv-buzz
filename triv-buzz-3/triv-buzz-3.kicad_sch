@@ -5607,7 +5607,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "Button_Switch_THT:SW_PUSH-12mm"
 			(at 180.34 78.74 0)
 			(hide yes)
 			(show_name no)
