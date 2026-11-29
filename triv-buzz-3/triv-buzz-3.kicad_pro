@@ -528,7 +528,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "2026-11-28-plot/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
