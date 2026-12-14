@@ -55,3 +55,23 @@ target_include_directories(buzzer-firmware PRIVATE
 
 pico_add_extra_outputs(buzzer-firmware)
 
+# led-test script
+add_executable(led-test led-test.c )
+
+pico_set_program_name(led-test "led-test")
+pico_set_program_version(led-test "0.1")
+
+# Modify the below lines to enable/disable output over UART/USB
+pico_enable_stdio_uart(led-test 0)
+pico_enable_stdio_usb(led-test 1)
+
+# Add the standard library to the build
+target_link_libraries(led-test
+        pico_stdlib)
+
+# Add the standard include files to the build
+target_include_directories(led-test PRIVATE
+        ${CMAKE_CURRENT_LIST_DIR}
+)
+
+pico_add_extra_outputs(led-test)
